@@ -1,0 +1,99 @@
+{
+  "label": "v3(改前)",
+  "file": "<project-root>/bench/v3.html",
+  "images": 100,
+  "rssBeforeMB": 1576.9,
+  "importMs": 1754,
+  "nodesAfterImport": 100,
+  "import": {
+    "frames": 48,
+    "avgMs": 36.1,
+    "p50": 16.7,
+    "p95": 16.8,
+    "maxMs": 700.1,
+    "over50": 2,
+    "longTaskCount": 2,
+    "longTaskTotalMs": 977,
+    "longTaskMaxMs": 701
+  },
+  "thumbsReadyAfterImportMs": 1,
+  "mem": {
+    "jsHeapMB": 0.8,
+    "domNodes": 2737,
+    "rssMB": 2154.6,
+    "afterInteractionJsHeapMB": 1,
+    "rssAfterMB": 2175.8
+  },
+  "serializeMs": 347.5,
+  "A_fit": {
+    "zoom": 0.15,
+    "pan": {
+      "frames": 256,
+      "avgMs": 17.1,
+      "p50": 16.7,
+      "p95": 16.8,
+      "maxMs": 116.6,
+      "over50": 1,
+      "longTaskCount": 2,
+      "longTaskTotalMs": 743,
+      "longTaskMaxMs": 636
+    },
+    "wheel": {
+      "frames": 142,
+      "avgMs": 16.7,
+      "p50": 16.7,
+      "p95": 16.7,
+      "maxMs": 16.8,
+      "over50": 0,
+      "longTaskCount": 0,
+      "longTaskTotalMs": 0,
+      "longTaskMaxMs": 0
+    },
+    "visibleNodes": 59,
+    "click": {
+      "avgMs": 678.4,
+      "maxMs": 760
+    },
+    "drag": {
+      "frames": 267,
+      "avgMs": 21.8,
+      "p50": 16.7,
+      "p95": 16.8,
+      "maxMs": 733.4,
+      "over50": 2,
+      "longTaskCount": 3,
+      "longTaskTotalMs": 2023,
+      "longTaskMaxMs": 709
+    },
+    "metricsTotal": {
+      "taskS": 14.3,
+      "scriptS": 7.6,
+      "layoutS": 0.1,
+      "recalcS": 0.1
+    }
+  },
+  "B_100": {
+    "pan": {
+      "frames": 255,
+      "avgMs": 16.7,
+      "p50": 16.7,
+      "p95": 16.8,
+      "maxMs": 33.2,
+      "over50": 0,
+      "longTaskCount": 1,
+      "longTaskTotalMs": 649,
+      "longTaskMaxMs": 649
+    },
+    "wheel": {
+      "frames": 142,
+      "avgMs": 16.7,
+      "p50": 16.7,
+      "p95": 16.7,
+      "maxMs": 16.8,
+      "over50": 0,
+      "longTaskCount": 0,
+      "longTaskTotalMs": 0,
+      "longTaskMaxMs": 0
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "name": "MCP initialize",
+      "ok": true,
+      "detail": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"storyboard-canvas\",\"version\":\"4.0.0\"},\"instructions\":\"这是「分镜拼板」画布的连"
+    },
+    {
+      "name": "tools/list 含 9 个工具",
+      "ok": true,
+      "detail": "list_nodes,get_selection,get_image,add_prompt_card,update_card,set_status,connect_nodes,add_image,export_project"
+    },
+    {
+      "name": "ping",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "页面未连接时给出明确错误",
+      "ok": true,
+      "detail": "错误：画布页面没有连接。请用 start-connector.bat 打开（或在浏览器打开 http://127.0.0.1:8837/ ），页面右上角显示「连接器：已连接」后再试。"
+    },
+    {
+      "name": "页面显示「连接器：已连接」",
+      "ok": true,
+      "detail": "连接器：已连接 ●"
+    },
+    {
+      "name": "页面里已有 1 张图",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "list_nodes 返回当前节点",
+      "ok": true,
+      "detail": "{\"title\": \"未命名分镜\", \"mode\": \"canvas\", \"count\": 1, \"nodes\": [{\"id\": \"id-hvch6zitr2\", \"type\": \"image\", \"name\": \"母版A\", \"role\": \"\", \"status\": \"\", \"x\": 549, \"y\": 291, \"w\": 180, \"h\": 330, \"note\": \"\", \"select"
+    },
+    {
+      "name": "get_selection 返回选中节点",
+      "ok": true,
+      "detail": "{\"count\": 1, \"nodes\": [{\"id\": \"id-hvch6zitr2\", \"type\": \"image\", \"name\": \"母版A\", \"role\": \"\", \"status\": \"\", \"x\": 549, \"y\": 291, \"w\": 180, \"h\": 330, \"note\": \"\", \"selected\": true, \"has_image\": true}]}"
+    },
+    {
+      "name": "get_image 返回缩小的 JPEG",
+      "ok": true,
+      "detail": "4871"
+    },
+    {
+      "name": "get_image 长边 ≤512",
+      "ok": true,
+      "detail": "{\"id\": \"id-hvch6zitr2\", \"name\": \"母版A\", \"width\": 341, \"height\": 512}"
+    },
+    {
+      "name": "get_image 找不到节点 → isError",
+      "ok": true,
+      "detail": "错误：找不到节点：不存在"
+    },
+    {
+      "name": "add_prompt_card 新增卡片并自动连线",
+      "ok": true,
+      "detail": "{\"id\": \"id-q75z65iu7n\", \"type\": \"prompt\", \"name\": \"合并提示词 · 测试\", \"role\": \"合并图\", \"status\": \"待生成\", \"x\": 799, \"y\": 291, \"w\": 300, \"h\": 236, \"note\": \"\", \"selected\": false, \"text\": \"@图1 的脸保持不变，她转身看向窗外。\"}"
+    },
+    {
+      "name": "DOM 里立即出现这张卡，文字正确",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "卡片带角色和状态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "角色/状态规范化存储",
+      "ok": true,
+      "detail": "merge/todo"
+    },
+    {
+      "name": "update_card 改文字",
+      "ok": true,
+      "detail": "{\"id\": \"id-q75z65iu7n\", \"type\": \"prompt\", \"name\": \"改名了\", \"role\": \"合并图\", \"status\": \"待生成\", \"x\": 799, \"y\": 291, \"w\": 300, \"h\": 236, \"note\": \"\", \"selected\": false, \"text\": \"改过的提示词\"}"
+    },
+    {
+      "name": "update_card append",
+      "ok": true,
+      "detail": "{\"id\": \"id-q75z65iu7n\", \"type\": \"prompt\", \"name\": \"改名了\", \"role\": \"合并图\", \"status\": \"待生成\", \"x\": 799, \"y\": 291, \"w\": 300, \"h\": 236, \"note\": \"\", \"selected\": false, \"text\": \"改过的提示词（追加）\"}"
+    },
+    {
+      "name": "set_status 批量设置",
+      "ok": true,
+      "detail": "{\"updated\": 2, \"nodes\": [{\"id\": \"id-hvch6zitr2\", \"type\": \"image\", \"name\": \"母版A\", \"role\": \"\", \"status\": \"通过\", \"x\": 549, \"y\": 291, \"w\": 180, \"h\": 330, \"note\": \"\", \"selected\": true, \"has_image\": true}, {"
+    },
+    {
+      "name": "set_status 英文别名",
+      "ok": true,
+      "detail": "{\"updated\": 1, \"nodes\": [{\"id\": \"id-q75z65iu7n\", \"type\": \"prompt\", \"name\": \"改名了\", \"role\": \"合并图\", \"status\": \"重做\", \"x\": 799, \"y\": 291, \"w\": 300, \"h\": 236, \"note\": \"\", \"selected\": false, \"text\": \"改过的提示词（"
+    },
+    {
+      "name": "add_image 从本机路径放入图片并连线",
+      "ok": true,
+      "detail": "{\"id\": \"id-uyqb40iudg\", \"type\": \"image\", \"name\": \"生成图1\", \"role\": \"分镜\", \"status\": \"\", \"x\": 459, \"y\": 645, \"w\": 180, \"h\": 300, \"note\": \"\", \"selected\": false, \"has_image\": true}"
+    },
+    {
+      "name": "新图已渲染出缩略图",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect_nodes 连线",
+      "ok": true,
+      "detail": "{\"id\": \"id-i91n96iuvo\", \"from\": \"id-hvch6zitr2\", \"to\": \"id-uyqb40iudg\", \"label\": \"参考\"}"
+    },
+    {
+      "name": "重复连线返回 existed",
+      "ok": true,
+      "detail": "{\"id\": \"id-i91n96iuvo\", \"existed\": true}"
+    },
+    {
+      "name": "add_image 拒绝非图片扩展名",
+      "ok": true,
+      "detail": "错误：只支持这些图片格式：.bmp .gif .jpeg .jpg .png .webp"
+    },
+    {
+      "name": "add_image 文件不存在 → 错误",
+      "ok": true,
+      "detail": "错误：找不到文件：/nonexistent/a.png"
+    },
+    {
+      "name": "export_project 拒绝路径穿越",
+      "ok": true,
+      "detail": "错误：filename 只能是文件名，不能带路径或特殊字符"
+    },
+    {
+      "name": "非提示词卡改 text → 错误",
+      "ok": true,
+      "detail": "错误：只有提示词卡可以改 text"
+    },
+    {
+      "name": "非法状态 → 明确错误",
+      "ok": true,
+      "detail": "错误：状态不认识：乱写（可用：待生成 / 已生成 / 通过 / 重做）"
+    },
+    {
+      "name": "未知工具 → isError",
+      "ok": true,
+      "detail": "错误：未知工具：no_such_tool"
+    },
+    {
+      "name": "export_project 写入 exports/ 且是合法工程",
+      "ok": true,
+      "detail": "{\"saved_to\": \"/tmp/sbtest-conn/connector/exports/t1.sbcanvas.json\", \"bytes\": 1237990, \"nodes\": 3, \"edges\": 3, \"title\": \"未命名分镜\"}"
+    },
+    {
+      "name": "导出的工程里不含 API Key/token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "list_nodes type=prompt 过滤",
+      "ok": true,
+      "detail": "{\"title\": \"未命名分镜\", \"mode\": \"canvas\", \"count\": 1, \"nodes\": [{\"id\": \"id-q75z65iu7n\", \"type\": \"prompt\", \"name\": \"改名了\", \"role\": \"合并图\", \"status\": \"重做\", \"x\": 799, \"y\": 291, \"w\": 300, \"h\": 236, \"note\": \"\", \""
+    },
+    {
+      "name": "选择变化后 get_selection 实时反映",
+      "ok": true,
+      "detail": "{\"count\": 2, \"nodes\": [{\"id\": \"id-uyqb40iudg\", \"type\": \"image\", \"name\": \"生成图1\", \"role\": \"分镜\", \"status\": \"\", \"x\": 459, \"y\": 645, \"w\": 180, \"h\": 300, \"note\": \"\", \"selected\": true, \"has_image\": true}, {\""
+    },
+    {
+      "name": "无 token 访问 → 401",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "错误 token → 401",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "正确 token → 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "伪造 Host → 403",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "跨站 Origin → 403",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "不发 CORS 头",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "首页由服务托管并注入 token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "HTTP-MCP tools/list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "HTTP-MCP tools/call 实时读到画布",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "监听地址只有 127.0.0.1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/api/proxy 转发并带上 Authorization",
+      "ok": true,
+      "detail": "{\"got\":{\"a\":1},\"auth\":\"Bearer sk-x\"}"
+    },
+    {
+      "name": "/api/proxy 无 token → 401",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/api/proxy 拒绝非 http(s)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "页面刷新后自动重连",
+      "ok": true,
+      "detail": "连接器：已连接 ●"
+    }
+  ]
+}

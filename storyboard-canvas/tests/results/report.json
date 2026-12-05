@@ -1,0 +1,385 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "name": "打开旧版工程",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "打开 v2 工程兼容",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "移动图片后连线跟着走",
+      "ok": true,
+      "detail": "p1y=170 p2y=250"
+    },
+    {
+      "name": "连线仍指向同一张图",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "滚轮缩放生效",
+      "ok": true,
+      "detail": "z=0.9935948988970589"
+    },
+    {
+      "name": "缩放以鼠标位置为中心",
+      "ok": true,
+      "detail": "{\"x\":-229.38455756945038,\"y\":168.32191483826207} -> {\"x\":-229.38455756945038,\"y\":168.32191483826207}"
+    },
+    {
+      "name": "平移 X",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "平移 Y",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON 含画布和格子",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回读图片和位置不丢",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回读视图",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "格子导出有尺寸",
+      "ok": true,
+      "detail": "2000x3105"
+    },
+    {
+      "name": "画布导出含内容",
+      "ok": true,
+      "detail": "976x1520"
+    },
+    {
+      "name": "画布导出像素非空",
+      "ok": true,
+      "detail": "183,149,11,255"
+    },
+    {
+      "name": "选中导出可用",
+      "ok": true,
+      "detail": "416x1520"
+    },
+    {
+      "name": "DownloadURL 格式",
+      "ok": true,
+      "detail": "image/png:S01.png:data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAKACAYAAACx"
+    },
+    {
+      "name": "uri-list 是 data URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "html 含 img",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "File 名称正确",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "角色文件名",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dragstart 写入 DownloadURL",
+      "ok": true,
+      "detail": "image/png:S01.png:data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAKACAYAAACx"
+    },
+    {
+      "name": "新建组合框并加入三张图",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "框内显示序号 1、2、3",
+      "ok": true,
+      "detail": "123"
+    },
+    {
+      "name": "框内调整顺序",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "把图拖出框变回独立图",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "工程 JSON 保存组合框和顺序",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重新打开后顺序不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "选中多张后合并成框",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "组合框单独导出有尺寸",
+      "ok": true,
+      "detail": "856x616"
+    },
+    {
+      "name": "组合框导出像素非空",
+      "ok": true,
+      "detail": "11,12,16,255"
+    },
+    {
+      "name": "组合框可拼成一张图拖出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PNG blob",
+      "ok": true,
+      "detail": "size=82490"
+    },
+    {
+      "name": "测试服务器已收文件",
+      "ok": true,
+      "detail": "{\"width\": 976, \"height\": 1520, \"groupWidth\": 856, \"groupHeight\": 616, \"png_bytes\": 82490, \"json_bytes\": 217850, \"group_png_bytes\": 40095}"
+    },
+    {
+      "name": "v4：打开 v3 工程（组合框+连线）兼容",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 性能：批量导入 12 张 1600×2400",
+      "ok": true,
+      "detail": 12
+    },
+    {
+      "name": "v4 性能：节点图片是 Blob 缩略图而不是整张 base64",
+      "ok": true,
+      "detail": "blob:http://127.0.0.1:8765/6ec53c57-c10d-44c5-af6e-349b45a26a5a | blob:http://12"
+    },
+    {
+      "name": "v4 性能：缩略图尺寸远小于原图",
+      "ok": true,
+      "detail": "341x512"
+    },
+    {
+      "name": "v4 性能：选中节点不重建其他节点的 DOM",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 性能：移动节点不重建无关连线/节点",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 性能：平移用 CSS transform",
+      "ok": true,
+      "detail": "matrix(1, 0, 0, 1, -80, -40)"
+    },
+    {
+      "name": "v4 性能：视野外节点被隐藏（culling）接口可用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 性能：工程 JSON 版本 4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 性能：缩略图缓存有记录",
+      "ok": true,
+      "detail": "{\"entries\":12,\"queue\":0,\"lastAutosaveMs\":0}"
+    },
+    {
+      "name": "v4 提示词卡：创建并与图片连线",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 提示词卡：DOM 有可编辑文本框",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 提示词卡：编辑同步到工程",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 提示词卡：角色/状态徽标显示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 提示词卡：有一键复制按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 提示词卡：点复制把全文放进剪贴板",
+      "ok": true,
+      "detail": "改过的文字"
+    },
+    {
+      "name": "v4 标签：设置角色和状态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 提示词卡：保存再打开不丢（文字/角色/状态/连线）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 提示词卡：导出整张画布含提示词卡",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 导出给 Agent：任务文本含图编号、需求、输出格式",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 导出给 Agent：zip 结构正确（PK 头、含 nodes.json 和图片）",
+      "ok": true,
+      "detail": 20223
+    },
+    {
+      "name": "v4 导入 Agent 结果：JSON（含 ```围栏 和多余文字）建卡 + 连线 + 改状态",
+      "ok": true,
+      "detail": "{\"cards\":1,\"statuses\":1,\"edges\":2,\"notes\":1,\"ids\":[\"id-34pr2vilvr\",\"id-okb63uilvt\"]}"
+    },
+    {
+      "name": "v4 导入 Agent 结果：纯文本也能建卡（--- 分隔多张）",
+      "ok": true,
+      "detail": "已应用：新增 2 张卡，更新 0 个标签，连线 0 条"
+    },
+    {
+      "name": "v4 导入 Agent 结果：空内容有提示",
+      "ok": true,
+      "detail": "导入失败：没有内容，请先把 Agent 的回复粘贴进来"
+    },
+    {
+      "name": "v4 导入：乱写的 JSON 不崩",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 API ① 角色提示词：自动建母版卡",
+      "ok": true,
+      "detail": "{\"cards\":1,\"statuses\":0,\"edges\":0,\"notes\":0,\"ids\":[\"id-3pwda0ima7\"]}"
+    },
+    {
+      "name": "v4 API ② 检查母版：写回通过/重做标签和意见",
+      "ok": true,
+      "detail": "{\"cards\":1,\"statuses\":2,\"edges\":2,\"notes\":1,\"ids\":[\"id-eq7xb9imbu\",\"id-ibg67cimbv\"]}"
+    },
+    {
+      "name": "v4 API ② 检查母版：重做卡连回原图",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 API ③ 合并提示词：2 张卡，各连向 2 张母版",
+      "ok": true,
+      "detail": "{\"cards\":2,\"statuses\":0,\"edges\":4,\"notes\":0,\"ids\":[\"id-sxaxllimd7\",\"id-xsvh2limd8\"]}"
+    },
+    {
+      "name": "v4 API ⑤ 视频提示词：建 video 卡",
+      "ok": true,
+      "detail": "{\"cards\":1,\"statuses\":0,\"edges\":1,\"notes\":0,\"ids\":[\"id-59egliimek\"]}"
+    },
+    {
+      "name": "v4 API：请求带 Authorization Bearer Key 且 model 正确",
+      "ok": true,
+      "detail": "[\"Bearer sk-test-123/mock-model\",\"Bearer sk-test-123/mock-model\",\"Bearer sk-test-123/mock-model\",\"Bearer sk-test-123/mock-model\"]"
+    },
+    {
+      "name": "v4 API：系统提示词是中文规则（脸交给图，文字只管动作 / @图N）",
+      "ok": true,
+      "detail": "你是「分镜画布」里的 AI 导演助理。用户用 AI 做短视频（猫咪短剧、人物视频、产品视频等），流程是：①角色提示词 →"
+    },
+    {
+      "name": "v4 API：用户消息带需求和任务说明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 API：视觉输入是降采样的 JPEG base64（2 张）",
+      "ok": true,
+      "detail": "4675,4695"
+    },
+    {
+      "name": "v4 API：图片长边不超过设置值（640）",
+      "ok": true,
+      "detail": "[[480,640],[480,640]]"
+    },
+    {
+      "name": "v4 API：①无图任务不发图片",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 API：Key 不进工程文件",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 API：Key 只在 localStorage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 API：错误 Key 给出可读提示（含 Key/浏览器读不到的解释）",
+      "ok": true,
+      "detail": "连不上接口（Failed to fetch）。可能是网络不通、Key 填错（OpenAI 对错误 Key 的回应浏览器读不到，会表现成这个错误），或该接口不允许浏览器直连——可以改用 start-connector.bat 打开本页，并在设置里勾选「通过本地连接器转发」。"
+    },
+    {
+      "name": "v4 API：模型没按 JSON 回复时整段当一张卡",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 API：关掉「发图片」时不带 image_url",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4 流程面板：5 个步骤",
+      "ok": true,
+      "detail": 5
+    },
+    {
+      "name": "v4 连接器接口：AGENT_API 含 9 个命令",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
