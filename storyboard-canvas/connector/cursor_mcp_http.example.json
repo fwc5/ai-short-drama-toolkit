@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "storyboard-canvas": {
+      "url": "http://127.0.0.1:8787/mcp",
+      "headers": { "Authorization": "Bearer 把 connector/token.txt 里的 token 填这里（或用 my-token.txt 固定它）" }
+    }
+  }
+}
