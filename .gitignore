@@ -1,0 +1,5 @@
+# connector tokens generated at runtime — never commit
+**/token.txt
+**/my-token.txt
+.DS_Store
+Thumbs.db
